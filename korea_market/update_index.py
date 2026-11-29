@@ -67,7 +67,7 @@ def update_index():
 
 <div class="section dash" style="margin-bottom:24px">
   <div class="sec-title">📌 대시보드</div>
-  <ul><li><a href="trading-value/">💹 거래대금이 몰리는 업종·종목 (주간 · 매주 일요일 갱신)</a></li></ul>
+  <ul><li><a href="trading-value/">💹 거래대금이 몰리는 업종·종목 (주간 · 매주 토요일 오전 갱신)</a></li></ul>
 </div>
 
 <div class="section">
